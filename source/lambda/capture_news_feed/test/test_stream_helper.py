@@ -18,7 +18,7 @@ import unittest
 from datetime import datetime
 
 from moto import mock_kinesis
-from util.helper import get_service_client
+from shared_util.service_helper import get_service_client
 from util.stream_helper import buffer_data_into_stream
 
 
